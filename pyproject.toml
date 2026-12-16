@@ -1,0 +1,17 @@
+[project]
+name = "p300-speller"
+version = "0.1.0"
+description = "Offline decoding of the BNCI 2014-008 P300 speller"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "jupyterlab>=4.4,<5",
+    "matplotlib>=3.9,<4",
+    "numpy>=2.2,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.7,<2",
+    "scipy>=1.15,<2",
+    "threadpoolctl>=3.5,<4",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
